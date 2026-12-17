@@ -1,0 +1,40 @@
+CAJA DE HERRAMIENTAS COMO WEB APP (GitHub Pages + iPhone)
+=========================================================
+Esta carpeta es la web completa. Tus fotos y PDF NUNCA se suben: todo se procesa dentro del
+iPhone (o del ordenador). Lo unico que se publica es el programa, sin datos tuyos ni del hospital.
+
+PUBLICAR EN GITHUB (sin instalar nada, desde el navegador)
+1. En github.com: "+" > New repository. Nombre, por ejemplo: herramientas.
+   Marca "Public" (con cuenta gratuita, GitHub Pages exige repositorio publico). Create repository.
+2. En el repositorio: "uploading an existing file" (o Add file > Upload files).
+   Arrastra TODOS los archivos de esta carpeta (index.html, sw.js, manifest.webmanifest y los 3 iconos PNG;
+   el LEEME no hace falta). Pulsa "Commit changes".
+3. Settings > Pages > Build and deployment > Source: "Deploy from a branch".
+   Branch: main, carpeta / (root) > Save.
+4. En 1-2 minutos aparece la direccion:  https://TU_USUARIO.github.io/herramientas/
+
+USARLA EN EL iPHONE
+1. Abre esa direccion en Safari.
+2. Boton Compartir > "Anadir a pantalla de inicio". Queda como una app mas, a pantalla completa.
+3. Tras la primera carga funciona SIN internet.
+4. Al terminar, el boton "Compartir / guardar..." abre el menu de iOS: "Guardar imagen" (Fotos) o
+   "Guardar en Archivos". "Descargar (ZIP)" lo guarda en Archivos.
+
+ACTUALIZAR
+Sube de nuevo los archivos nuevos al repositorio (reemplazan a los anteriores). La app se actualiza
+sola la siguiente vez que la abras con conexion (puede hacer falta abrirla dos veces).
+
+LIMITES EN iPHONE
+- Video: la pestana Video reduce (MP4/MOV/MKV con H.264, 720p-1080p, tamano objetivo, recortar, quitar audio).
+  En iPhone necesita iOS 16.4 o superior y es mas lento; videos HEVC/HDR o muy largos pueden fallar por memoria.
+  Difuminar y marca de agua EN VIDEO, y formatos como AVI, solo con el ordenador (Caja_Herramientas.bat).
+- Fotos de mas de 16 megapixeles (p. ej. modo 48 MP): se reducen a 16 MP por limite de iOS.
+- Al elegir fotos, iOS puede convertir HEIC a JPG y quitar la ubicacion segun la opcion "Opciones" del selector.
+- Comprimir PDF convierte las paginas en imagen (el texto deja de poder seleccionarse).
+
+ANDROID (Chrome)
+- Abre la direccion en Chrome > menu (3 puntos) > "Instalar aplicacion". Video: usa el codificador del movil (rapido).
+- Videos de mas de ~1 GB pueden agotar la memoria: dividelos antes.
+
+LICENCIAS
+- Video: libreria Mediabunny (MPL-2.0, https://mediabunny.dev). Tambien libheif-js, pdf-lib y pdf.js, con sus licencias.
