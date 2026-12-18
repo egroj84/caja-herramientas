@@ -38,3 +38,9 @@ ANDROID (Chrome)
 
 LICENCIAS
 - Video: libreria Mediabunny (MPL-2.0, https://mediabunny.dev). Tambien libheif-js, pdf-lib y pdf.js, con sus licencias.
+
+EDITAR PDF (pestana "Rellenar PDF")
+- Anade texto (Arial, Times o Courier; tamano, negrita, cursiva, color y varias lineas), tics, fecha, firma e imagenes/sellos (PNG con transparencia o JPG).
+- Firma: se dibuja con el dedo (iPhone) o el raton, o se usa una imagen.
+- En el movil: pulsa la herramienta, toca la pagina, escribe en el cuadro de la barra y ajusta el formato.
+- No se puede cambiar el texto que YA trae el PDF; se escribe encima (o se tapa con una imagen blanca).
