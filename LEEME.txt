@@ -16,7 +16,7 @@ PUBLICAR EN GITHUB (sin instalar nada, desde el navegador)
 USARLA EN EL iPHONE
 1. Abre esa direccion en Safari.
 2. Boton Compartir > "Anadir a pantalla de inicio". Queda como una app mas, a pantalla completa.
-3. Tras la primera carga funciona SIN internet.
+3. Tras la primera carga funciona SIN internet (salvo la busqueda opcional de etiquetas de musica).
 4. Al terminar, el boton "Compartir / guardar..." abre el menu de iOS: "Guardar imagen" (Fotos) o
    "Guardar en Archivos". "Descargar (ZIP)" lo guarda en Archivos.
 
@@ -37,6 +37,7 @@ ANDROID (Chrome)
 - Videos de mas de ~1 GB pueden agotar la memoria: dividelos antes.
 
 LICENCIAS
+- Musica a MP3: codificador lamejs (LGPL-3.0). MP3 de velocidad constante (CBR) de 64 a 320 kbps.
 - Video: libreria Mediabunny (MPL-2.0, https://mediabunny.dev). Tambien libheif-js, pdf-lib y pdf.js, con sus licencias.
 
 EDITAR PDF (pestana "Rellenar PDF")
@@ -44,3 +45,9 @@ EDITAR PDF (pestana "Rellenar PDF")
 - Firma: se dibuja con el dedo (iPhone) o el raton, o se usa una imagen.
 - En el movil: pulsa la herramienta, toca la pagina, escribe en el cuadro de la barra y ajusta el formato.
 - No se puede cambiar el texto que YA trae el PDF; se escribe encima (o se tapa con una imagen blanca).
+
+MUSICA A MP3
+- Convierte FLAC, WAV, OGG, M4A/AAC, OPUS, MP3 (y AIFF solo donde el navegador lo lea, p. ej. Safari) a MP3 de 128, 192, 256, 320 kbps u otra velocidad. No se admite WMA.
+- Del FLAC y del MP3 se leen solos titulo, artista, album, ano, pista, genero y caratula, y se escriben en el MP3.
+- Boton "Etiquetas" de cada cancion: editar a mano o BUSCAR EN INTERNET (iTunes y MusicBrainz) y aplicar datos y caratula. "Buscar etiquetas en internet (todas)" rellena solo los campos vacios.
+- Privacidad: en la busqueda solo se envian titulo y artista; el audio nunca sale del dispositivo. Necesita conexion.
