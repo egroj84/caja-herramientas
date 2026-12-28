@@ -44,6 +44,11 @@ PDF A IMÁGENES
 - Pasa las páginas de un PDF a JPG o PNG (72 a 300 ppp, con rango de páginas) o saca solo las fotos que lleva incrustadas.
 - Si el PDF tiene contraseña, hay que quitársela antes.
 
+ESCÁNER DE DOCUMENTOS
+- Haz una foto a un papel (o elige fotos de la galería): busca los bordes, lo endereza, quita las sombras y deja el papel blanco.
+- Una o varias fotos: cada foto es una página, y todas se unen en un solo PDF (o una imagen JPG por página).
+- Puedes ajustar las esquinas con el dedo, girar, y elegir color, blanco y negro, grises u original.
+
 LICENCIAS
 - Libros a EPUB: lector de MOBI/AZW3 de lingo-reader y fflate (ambos MIT).
 - Musica a MP3: codificador lamejs (LGPL-3.0). MP3 de velocidad constante (CBR) de 64 a 320 kbps.
