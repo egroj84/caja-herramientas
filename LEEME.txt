@@ -36,7 +36,16 @@ ANDROID (Chrome)
 - Abre la direccion en Chrome > menu (3 puntos) > "Instalar aplicacion". Video: usa el codificador del movil (rapido).
 - Videos de mas de ~1 GB pueden agotar la memoria: dividelos antes.
 
+RENOMBRAR ARCHIVOS
+- Renombra muchos archivos a la vez: fecha de la foto + nombre, numerar, limpiar acentos/espacios o buscar y reemplazar.
+- Ves la vista previa antes de hacerlo. Los originales no se tocan: se entregan copias con el nombre nuevo (ZIP o compartir) y un registro con el nombre antiguo de cada uno.
+
+PDF A IMÁGENES
+- Pasa las páginas de un PDF a JPG o PNG (72 a 300 ppp, con rango de páginas) o saca solo las fotos que lleva incrustadas.
+- Si el PDF tiene contraseña, hay que quitársela antes.
+
 LICENCIAS
+- Libros a EPUB: lector de MOBI/AZW3 de lingo-reader y fflate (ambos MIT).
 - Musica a MP3: codificador lamejs (LGPL-3.0). MP3 de velocidad constante (CBR) de 64 a 320 kbps.
 - Video: libreria Mediabunny (MPL-2.0, https://mediabunny.dev). Tambien libheif-js, pdf-lib y pdf.js, con sus licencias.
 
@@ -51,3 +60,13 @@ MUSICA A MP3
 - Del FLAC y del MP3 se leen solos titulo, artista, album, ano, pista, genero y caratula, y se escriben en el MP3.
 - Boton "Etiquetas" de cada cancion: editar a mano o BUSCAR EN INTERNET (iTunes y MusicBrainz) y aplicar datos y caratula. "Buscar etiquetas en internet (todas)" rellena solo los campos vacios.
 - Privacidad: en la busqueda solo se envian titulo y artista; el audio nunca sale del dispositivo. Necesita conexion.
+
+LIBROS A EPUB
+- Convierte MOBI, AZW, AZW3 (KF8), FB2 (tambien .fb2.zip), TXT y HTML a EPUB 3 (con indice NCX para lectores antiguos). Conserva portada, titulo, autor, capitulos, indice, imagenes y enlaces internos.
+- Lee en iPhone (app Libros), Android y Kindle (con "Enviar a Kindle" de Amazon, que acepta EPUB).
+- NO convierte libros con DRM (comprados con candado), ni KFX ni PDF. EPUB ya es el destino.
+- TXT: detecta capitulos ("Capitulo 3", "Chapter 3", "Parte II"...) y, si no hay, corta en partes. Detecta el idioma o puedes fijarlo en "Mas ajustes".
+- Los EPUB generados se han validado con epubcheck (0 errores) en una bateria de libros de prueba.
+
+INICIO
+- La pagina de inicio muestra todas las herramientas como tarjetas con icono; tambien puedes usar las pestanas de arriba.
