@@ -56,7 +56,7 @@ OCR: LEER TEXTO
 LEER QR Y BARRAS
 - Saca el contenido de códigos QR y de barras (EAN, UPC, Code 128, Code 39, DataMatrix, PDF417...) desde fotos, PDF o con la cámara.
 - Si una foto tiene varios códigos, los lee todos. Entiende wifi, contactos, enlaces y eventos. Puedes copiar la lista o guardarla en un TXT.
-- Al leer un código de producto se ve el país donde está registrado. Con el botón «Buscar producto» (necesita internet) se consulta Open Food Facts y bases hermanas: nombre, marca, cantidad, dónde se fabrica, ingredientes, alérgenos, valor nutricional por 100 g, Nutri-Score y más. Para los libros (ISBN) consulta Open Library, y para medicamentos españoles, CIMA. Solo se envía el número del código, nunca la imagen.
+- Al leer un código de producto se ve el país donde está registrado. Con el botón «Buscar producto» (necesita internet) se consulta Open Food Facts y bases hermanas: nombre, marca, cantidad, dónde se fabrica, ingredientes, alérgenos, valor nutricional por 100 g, Nutri-Score y más. Para los libros (ISBN) consulta Open Library, y para medicamentos españoles, CIMA. Solo se envía el número del código, nunca la imagen. La foto del producto viene de usuarios, así que por defecto no se muestra (hay una casilla para verla). Para fotos profesionales y la web oficial hay enlaces que abren un buscador.
 - Los datos de esas bases los aportan usuarios y pueden estar incompletos o tener errores. Para productos que no son comida (modelo, referencia) suele haber pocos datos.
 - La cámara en vivo necesita abrir la web desde la dirección https (GitHub Pages). Con el archivo suelto del PC usa fotos.
 
