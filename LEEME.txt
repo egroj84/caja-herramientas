@@ -49,6 +49,19 @@ ESCÁNER DE DOCUMENTOS
 - Una o varias fotos: cada foto es una página, y todas se unen en un solo PDF (o una imagen JPG por página).
 - Puedes ajustar las esquinas con el dedo, girar, y elegir color, blanco y negro, grises u original.
 
+OCR: LEER TEXTO
+- Saca el texto de fotos y de PDF escaneados (español). Puedes copiarlo, guardarlo en un TXT o crear un PDF en el que se pueda buscar y copiar el texto.
+- Funciona sin internet: el lector va incluido. Usa letra impresa, bien iluminada y la foto derecha; la letra a mano no la lee bien.
+
+CENSURAR PDF
+- Tapa nombres, DNI, teléfonos... con rectángulos negros. Las páginas tapadas se convierten en imagen, así que el texto que había debajo desaparece de verdad del archivo.
+- «Copiar a todas las páginas» repite las mismas zonas en todo el documento. Las páginas sin zonas se dejan tal cual. Revisa siempre el resultado antes de enviarlo.
+
+PDF: NUMERAR, MARCA DE AGUA Y RECORTAR
+- Numerar páginas: «Página 3 de 10», posición, tamaño y opción de saltar la portada.
+- Marca de agua: texto o imagen translúcida (diagonal u horizontal), con tamaño y opacidad.
+- Recortar márgenes: oculta los bordes de todas las páginas (no borra el contenido; para eso, Censurar PDF).
+
 LICENCIAS
 - Libros a EPUB: lector de MOBI/AZW3 de lingo-reader y fflate (ambos MIT).
 - Musica a MP3: codificador lamejs (LGPL-3.0). MP3 de velocidad constante (CBR) de 64 a 320 kbps.
@@ -75,3 +88,4 @@ LIBROS A EPUB
 
 INICIO
 - La pagina de inicio muestra todas las herramientas como tarjetas con icono; tambien puedes usar las pestanas de arriba.
+- OCR: Tesseract.js y datos de idioma Tesseract (Apache 2.0).
