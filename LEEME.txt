@@ -56,6 +56,8 @@ OCR: LEER TEXTO
 LEER QR Y BARRAS
 - Saca el contenido de códigos QR y de barras (EAN, UPC, Code 128, Code 39, DataMatrix, PDF417...) desde fotos, PDF o con la cámara.
 - Si una foto tiene varios códigos, los lee todos. Entiende wifi, contactos, enlaces y eventos. Puedes copiar la lista o guardarla en un TXT.
+- Al leer un código de producto se ve el país donde está registrado. Con el botón «Buscar producto» (necesita internet) se consulta Open Food Facts y bases hermanas: nombre, marca, cantidad, dónde se fabrica, ingredientes, alérgenos, valor nutricional por 100 g, Nutri-Score y más. Para los libros (ISBN) consulta Open Library, y para medicamentos españoles, CIMA. Solo se envía el número del código, nunca la imagen.
+- Los datos de esas bases los aportan usuarios y pueden estar incompletos o tener errores. Para productos que no son comida (modelo, referencia) suele haber pocos datos.
 - La cámara en vivo necesita abrir la web desde la dirección https (GitHub Pages). Con el archivo suelto del PC usa fotos.
 
 CREAR QR
@@ -99,6 +101,6 @@ LIBROS A EPUB
 
 INICIO
 - La pagina de inicio muestra todas las herramientas como tarjetas con icono; tambien puedes usar las pestanas de arriba.
-- Leer QR y barras: ZXing (zxing-js, MIT/Apache 2.0).
+- Leer QR y barras: ZXing (zxing-js, MIT/Apache 2.0). Datos de producto: Open Food Facts (ODbL), Open Library y CIMA-AEMPS.
 - Crear QR: generador qrcode-generator de Kazuhiko Arase (MIT).
 - OCR: Tesseract.js y datos de idioma Tesseract (Apache 2.0).
