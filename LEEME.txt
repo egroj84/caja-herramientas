@@ -53,6 +53,11 @@ OCR: LEER TEXTO
 - Saca el texto de fotos y de PDF escaneados (español). Puedes copiarlo, guardarlo en un TXT o crear un PDF en el que se pueda buscar y copiar el texto.
 - Funciona sin internet: el lector va incluido. Usa letra impresa, bien iluminada y la foto derecha; la letra a mano no la lee bien.
 
+LEER QR Y BARRAS
+- Saca el contenido de códigos QR y de barras (EAN, UPC, Code 128, Code 39, DataMatrix, PDF417...) desde fotos, PDF o con la cámara.
+- Si una foto tiene varios códigos, los lee todos. Entiende wifi, contactos, enlaces y eventos. Puedes copiar la lista o guardarla en un TXT.
+- La cámara en vivo necesita abrir la web desde la dirección https (GitHub Pages). Con el archivo suelto del PC usa fotos.
+
 CREAR QR
 - Códigos QR de enlace o texto, wifi, contacto, correo, teléfono, SMS, WhatsApp, ubicación y evento de calendario.
 - Puedes cambiar la forma de los puntos, los colores, ponerle un logo en el centro y un texto debajo. Se guarda como PNG, SVG o PDF.
@@ -94,5 +99,6 @@ LIBROS A EPUB
 
 INICIO
 - La pagina de inicio muestra todas las herramientas como tarjetas con icono; tambien puedes usar las pestanas de arriba.
+- Leer QR y barras: ZXing (zxing-js, MIT/Apache 2.0).
 - Crear QR: generador qrcode-generator de Kazuhiko Arase (MIT).
 - OCR: Tesseract.js y datos de idioma Tesseract (Apache 2.0).
